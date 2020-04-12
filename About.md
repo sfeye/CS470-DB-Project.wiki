@@ -7,3 +7,4 @@
 * Branch management
 
 ### `Joshua Wendl`
+* Back end architecture
