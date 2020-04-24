@@ -4,7 +4,7 @@
 ### `npm test`
 
 This runs **mocha** tests in the back-end testing api calls. <br/>
-Uses **chai** for assertions.
+Uses **chai** for assertions and **nyc** for coverage results.
 
 ### coverage
 
