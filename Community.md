@@ -1,4 +1,12 @@
 ## Testing
+### `npm test`
+
+This runs **enzyme** tests in the front end mainly focusing on redux-store state. <br/>
+Uses **redux logger** and **thunk** unit tests for determining results.
+
+### coverage
+
+![image](https://user-images.githubusercontent.com/37005498/80251362-1b73fc80-863b-11ea-8542-fda457f5fdf1.png)
 
 ### `cd react-backend`
 ### `npm test`
